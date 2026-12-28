@@ -24,13 +24,19 @@ Question: "Should I use SQLite or Postgres for my small app?" (written by hand t
 ## Works with
 Two versions of the same rules:
 
-| Where | File to use | Tested |
-|---|---|---|
-| Claude Code, in a terminal, including the one inside PyCharm | `skim-mode.md` | yes |
-| Codex (GPT) and Antigravity (Gemini) | `other-agents/AGENTS.md` | yes, one question each |
-| Cursor, GitHub Copilot, JetBrains Junie, opencode and other tools that read [AGENTS.md](https://agents.md) | `other-agents/AGENTS.md` | no |
+| Where | File to use |
+|---|---|
+| Claude Code, in a terminal or inside an editor such as PyCharm | `skim-mode.md` |
+| Codex (GPT), Antigravity (Gemini), Cursor, GitHub Copilot, JetBrains Junie, opencode and other tools that read [AGENTS.md](https://agents.md) | `other-agents/AGENTS.md` |
 
-In our test Gemini followed the format closely and GPT more loosely. Helper agents that Claude Code starts mostly keep their own writing style.
+Some AIs follow the format more closely than others. Helper agents that Claude Code starts mostly keep their own writing style.
+
+## Get it
+```
+git clone https://github.com/49tabsopen/skim-mode && cd skim-mode
+```
+
+The commands below are for Mac and Linux. On Windows, copy the same files by hand: `~` is your user folder, such as `C:\Users\you`.
 
 ## Install in Claude Code
 **1.** In this folder, copy the style to where Claude Code looks for it:
